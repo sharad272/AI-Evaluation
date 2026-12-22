@@ -1,0 +1,24 @@
+A LLM based app can have multiple point of Failures
+
+To cover these we need to multiple eval pipelines.
+
+
+A workfoow eval is also important to test the app E2E along with component-  level evals!
+ 
+
+
+ Failure points
+
+ - component level
+ - workflow level 
+ - Entire app (to check the token utilization or latency)
+
+
+ LLM Application Eval - (Risk Categories)
+ 
+- Application Quality --> "Is the answer any good?"
+
+- Safety --> "Could the answer cause harm?"
+
+- Operational --> "Is it fast, cheap and reliable enough to run?"
+

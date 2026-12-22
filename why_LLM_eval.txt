@@ -1,0 +1,17 @@
+Why LLM Evals??
+
+To avoid vibes test (casually testing of the App) of our LLM based application.
+
+
+Software Testing vs LLM Evals:
+
+S/W Testing is always deterministic i.e. for a given input output will always be same.
+For Ex: In a calculator, 2+2 will be always be 4
+
+In Software testing, Only benchmark is correctness.
+
+
+
+While LLM based testing is probablistic i.e. for the same input out put will be different.
+
+LLM based apps required multi-dimensional check like for a RAG app, the output/answer will checked factually, tonality, groundedness, latenecy. cost for the answer, completeness

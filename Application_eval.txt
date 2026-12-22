@@ -1,0 +1,33 @@
+Application Evals assess the behaviour and performance of an LLM-powered application,
+whether at the level of an entire system or a specific component within it.
+
+Application Evals ask:
+- Did it anser correctly?
+- Was the answer faithful to the retreived context?
+- Did it avoid hallucinnating policies?
+- Did it respond quickly enough?
+- Did it stay safe?
+
+
+LLM Application Eval Workflow:
+
+Define Task & Target
+      
+Define a sucess criteria
+
+Build a dataset--------------------------------------------------------------------
+                                                                                   |
+Define an eval method --> Automated/manual/LLM                                     |
+                                                                                   |
+Run the model --> Feed the built dataset to the model -----------                  |
+                                                                |              Production Failures
+Evaluate the results                                            |                   |
+                                                        Improve the model           |
+Analyze the results----------------------------------------------                   |
+                                                                                    |
+Deploy & Monitor---------------------------------------------------------------------
+
+
+
+
+A single LLm based app can have >1 evals
